@@ -1,0 +1,9 @@
+This folder should contain your profile image and other media assets.
+
+For best results:
+- Use a high-quality profile image (minimum 400x500 pixels)
+- Name it "profile.jpg" or "profile.png"
+- Place it in this images folder
+
+The website currently uses a placeholder image from https://via.placeholder.com/400x500
+Replace it with your actual image for better results.
